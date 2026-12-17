@@ -102,6 +102,26 @@ Add to your DI container:
 \Yii::$container->setSingleton(\yii\db\Connection::class);
 ```
 
+## Validation responses
+
+For `HttpValidationException`, `Response` sets HTTP status 400. With debug mode
+off, `ErrorHandler` uses the same name and message for every model.
+
+```json
+{
+    "name": "Validation Error",
+    "message": "Validation failed.",
+    "code": 0,
+    "errors": [
+        {"attribute": "title", "details": "Title is required."}
+    ]
+}
+```
+
+Clients can use `errors[].attribute` and `errors[].details` to display field
+errors. The exception code is preserved. Debug mode keeps the original
+exception message and includes the exception type and model values.
+
 ## TODO
 1. Documentation
 2. Tests
