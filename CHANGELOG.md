@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [1.18.0] - 2026-12-17
 
 ### Changed
 
@@ -24,5 +24,5 @@
 - `Request::getReferrerBase()` now returns an empty string without a deprecation
   warning when the request has no `Referer` header.
 
-[Unreleased]: https://github.com/wearesho-team/yii-http/compare/1.17.0...master
+[1.18.0]: https://github.com/wearesho-team/yii-http/compare/1.17.0...1.18.0
 [1.17.0]: https://github.com/wearesho-team/yii-http/releases/tag/1.17.0
