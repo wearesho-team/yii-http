@@ -27,6 +27,9 @@ class ErrorHandler extends web\ErrorHandler
             $model = $exception->getModel();
             if (YII_DEBUG) {
                 $exceptionArray['values'] = $model->getAttributes();
+            } else {
+                $exceptionArray['name'] = 'Validation Error';
+                $exceptionArray['message'] = 'Validation failed.';
             }
 
             $exceptionArray['errors'] = [];
